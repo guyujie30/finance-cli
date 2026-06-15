@@ -1,0 +1,21 @@
+# AI 工具本地配置
+.claude/settings.local.json
+.cursor/
+.aider*
+.continue/
+.cody/
+
+# 密钥和凭证
+*.pem
+*.key
+credentials.json
+.npmrc
+.aws/
+.ssh/
+
+# Python
+__pycache__/
+*.pyc
+
+# 数据库文件（本地数据，不提交）
+finance.db
